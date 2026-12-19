@@ -14,6 +14,7 @@ Test.@testset "KinematicCoordinateTransformations" begin
     include("composed.jl")
     include("steady_rot_y.jl")
     include("steady_rot_z.jl")
+    include("steady_rot_axis.jl")
     include("ad.jl")
 
 end

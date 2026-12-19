@@ -10,6 +10,7 @@ The transformations currently supported:
   * `ConstantLinearMap`: transformation of the form `x_new = A*x` for input vector `x`, where `A` is independent of time.
   * `ConstantVelocityTransformation`: transformation of the form `x_new = x .+ x0 .+ (t - t0).*v0`, where `x0`, `t0`, and `v0` are parameters associated with the transformation, and `t` is time.
   * `SteadyRot{X,Y,Z}Transformation`: steady rotations about the ``X``, ``Y`` or ``Z`` axes. "Steady" here means rotating at a constant rate.
+  * `SteadyRotAxisTransformation(t0, ω, θ, axis)`: steady rotation about any fixed axis through the origin. The three-component axis is normalized at construction; positive angles follow the right-hand rule. The angle at time `t` is `ω*(t - t0) + θ`. Supports derivatives through jerk and composition just like the Cartesian-axis rotations.
 
 ## Acknowledgements
 This package was heavily inspired by [CoordinateTransformations.jl](https://github.com/JuliaGeometry/CoordinateTransformations.jl).

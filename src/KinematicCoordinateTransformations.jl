@@ -41,6 +41,9 @@ export SteadyRotYTransformation
 include("steady_rot_z.jl")
 export SteadyRotZTransformation
 
+include("steady_rot_axis.jl")
+export SteadyRotAxisTransformation
+
 include("constant_linear_map.jl")
 export ConstantLinearMap
 
